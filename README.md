@@ -1,10 +1,10 @@
 <h1 align="center">﷽</h1>
 <h1 align="center">
-<font size="6"><b>🛦 X-26 GREYWOLF PT-1</b></font>
+<font size="6"><b>🛦 YX-26 GREYWOLF PT-1</b></font>
 </h1><br>
 
 <h4 align="center">
-  <b>The First High-Performance Experimental 12S EDF Prototype of the YF-26 GREYWOLF Program</b>
+  <b>The First High-Performance Experimental 12S EDF Prototype of the YX-26 GREYWOLF Program</b>
 </h4>
 <p align="center">
   <a href="#technical-specifications">Technical Specifications</a> •
