@@ -45,7 +45,7 @@ The **X-26 GREYWOLF PT-1** is a high-speed, scratch-built experimental scale RC 
   * *Maximum Operational Testing Payload (4.5 kg):* 24.6 m/s - 26.1 m/s (~94 km/h)
 * **Control Surface Mixing:** Implements symmetrical **Flaperon** mixing, deflecting both flaps and main ailerons together at takeoff. This transforms **41.5% of the total wing area ($372.68\text{ cm}^2$)** into an active camber-shifting high-lift surface, rocketing the maximum takeoff lift coefficient ($C_{L_{\text{max}}}$) to approximately 0.165.
 
-*Note: The structural frames, nose cone mechanics, and intake paths are modeled as completely independent components within the source assembly to allow for modular fabrication and fast battery bay accessibility.*
+*Note: The Takeoff Speeds and payload carriage capabilities are estimates not proven in real life.*
 
 ---
 
