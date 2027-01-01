@@ -29,7 +29,7 @@
 
 ## Technical Specifications
 
-The **X-26 GREYWOLF PT-1** is a high-speed, scratch-built experimental scale RC jet aircraft. It is engineered around an advanced integrated propulsion duct system and a multi-axis high-lift control surface layout to study level transonic airflow behaviors, intake fluid dynamics, and low-altitude flight stability.
+The **X-26 GREYWOLF PT-1** is a high-speed, scratch-built experimental scale RC jet aircraft. It is engineered around an advanced integrated propulsion duct system and a multi-axis high-lift control surface layout to study level airflow behaviors, intake fluid dynamics, and low-altitude flight stability.
 
 * **Total Length of Aircraft:** 1.3 - 1.5 meters
 * **Total Height of Aircraft (without landing Gear):** 0.3m (~30cm)
@@ -37,10 +37,10 @@ The **X-26 GREYWOLF PT-1** is a high-speed, scratch-built experimental scale RC 
 * **Wingspan:** ~1.0 meter
 * **Wing Area:** ~0.1 m²
 * **Total Control Channels:** 6 Channels (2x Flaps, 2x Ailerons, 2x Stabilators)
-* **Aerodynamic Design & Fluid Optimization:** Validated via rigorous computational fluid dynamics (CFD) steady-state solver testing run at a 20 m/s airspeed vector, establishing a baseline cruise lift coefficient ($C_L$) of 0.0141 and an ultra-low geometric shape drag coefficient ($C_D$) of 0.0018.
+* **Aerodynamic Design & Fluid Optimization:** Validated via rigorous computational fluid dynamics (CFD) steady-state solver testing run at a 20 m/s airspeed vector, establishing a baseline cruise lift coefficient ($C_L$) of 0.0141 and an ultra-low geometric shape drag coefficient ($C_D$) of 0.018.
 * **Special Intake Engineering:** Features a custom-modeled internal S-Duct intake routing system designed to stabilize incoming air turbulence and manage static pressure gradients under high mass flows.
-* **Performance Profile:** Estimated empty airframe weight ranges from 2.0 to 3.0 kg. Powered by a high-output 12S electric ducted fan producing between 4.0 - 5.0 kg of static thrust, yielding a >1:1 thrust-to-weight ratio for a flight envelope targeting 100 - 110 mph.
-* **Short-Runway (STOL) Takeoff Speeds:**
+* **Performance Profile(estimate):** Estimated empty airframe weight ranges from 2.0 to 3.0 kg. Powered by a high-output 12S electric ducted fan producing between 4.0 - 5.0 kg of static thrust, yielding a >1:1 thrust-to-weight ratio for a flight envelope targeting 100 - 110 mph.
+* **Short-Runway (STOL) Takeoff Speeds(estimate):**
   * *Unladen / Light Test Rig (3.5 kg):* 21.3 m/s - 23.0 m/s (~76 km/h)
   * *Maximum Operational Testing Payload (4.5 kg):* 24.6 m/s - 26.1 m/s (~94 km/h)
 * **Control Surface Mixing:** Implements symmetrical **Flaperon** mixing, deflecting both flaps and main ailerons together at takeoff. This transforms **41.5% of the total wing area ($372.68\text{ cm}^2$)** into an active camber-shifting high-lift surface, rocketing the maximum takeoff lift coefficient ($C_{L_{\text{max}}}$) to approximately 0.165.
